@@ -5,7 +5,7 @@ An evidence-gated Retrieval-Augmented Generation system for answering questions 
 | Resource | Link |
 |---|---|
 | Deployed Application | **[Live Demo](https://assignment-project-nokk2qwnkvtctabihvejnb.streamlit.app/)** |
-| GitHub Repository | **[Assignment-Project]
+
 
 ---
 
