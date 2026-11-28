@@ -217,8 +217,8 @@ The interface exposes:
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/diyaavirmani/Assignment-Project.git
-cd Assignment-Project
+git clone https://github.com/Pantkartik/Telecom-Standards-Assistant.git
+cd Telecom-Standards-Assistant
 ```
 
 ### 2. Create a virtual environment
